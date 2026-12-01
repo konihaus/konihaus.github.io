@@ -1264,10 +1264,10 @@ function equalizeServiceCards() {
   var run = function (el) {
     var to = parseInt(el.getAttribute('data-count-to'), 10) || 0;
     if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = to; return; }
-    var t0 = null, dur = 1800;
+    var t0 = null, dur = 4200;
     var step = function (t) {
       if (t0 === null) t0 = t;
-      var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+      var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 5);
       el.textContent = Math.round(to * e);
       if (p < 1) requestAnimationFrame(step);
     };
