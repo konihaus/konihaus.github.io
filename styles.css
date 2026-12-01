@@ -6033,3 +6033,14 @@ html[data-contrast="high"] .services__note {
 .legal__top a { text-decoration: none; color: var(--ink-3); }
 .legal__top a:hover { text-decoration: underline; color: var(--forest); }
 .legal__toc { scroll-margin-top: 96px; }
+
+.brands__cta { margin: 32px 0 0; text-align: center; }
+
+.brands__count { margin: 36px 0 0; text-align: center; font-size: 1.0625em; color: var(--ink-3); }
+.brands__count .count-num, .brands__count .count-plus { font-family: var(--serif); font-size: 2em; line-height: 1; color: var(--forest); font-variant-numeric: tabular-nums; }
+.brands__count + .brands__cta { margin-top: 16px; }
+@media (max-width: 900px) {
+  .about__badge { justify-content: center; padding: 0; width: 84px; height: 84px; }
+  .about__badge .bnum { font-size: 18px; }
+  .about__badge .blbl { font-size: 10.5px; line-height: 1.2; }
+}

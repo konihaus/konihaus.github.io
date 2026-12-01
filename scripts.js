@@ -1256,3 +1256,27 @@ function equalizeServiceCards() {
     setTimeout(() => { el.textContent = words[i]; el.classList.remove('rotword--out'); }, 600);
   }, 3200);
 })();
+
+// Animated device counter (0 -> target when scrolled into view)
+(function () {
+  var els = document.querySelectorAll('[data-count-to]');
+  if (!els.length) return;
+  var run = function (el) {
+    var to = parseInt(el.getAttribute('data-count-to'), 10) || 0;
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = to; return; }
+    var t0 = null, dur = 1800;
+    var step = function (t) {
+      if (t0 === null) t0 = t;
+      var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(to * e);
+      if (p < 1) requestAnimationFrame(step);
+    };
+    el.textContent = '0';
+    requestAnimationFrame(step);
+  };
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) { if (en.isIntersecting) { run(en.target); io.unobserve(en.target); } });
+  }, { threshold: 0.6 });
+  els.forEach(function (el) { io.observe(el); });
+})();

@@ -7,6 +7,7 @@
     "service": "Service",
     "app": "App",
     "new": "New",
+    "catalog": "Catalog",
     "packages": "Packages",
     "intro": "What is Konihaus",
     "blog": "Blog",
@@ -307,7 +308,7 @@
       "Phone Support (response within 12h, working hours)"
     ],
     "pkg3_btn": "Request a quote",
-    "pkg3_note": "Setup investment <span class=\"pkg__setup-range\">CHF ~1500</span> · <span class=\"pkg__highlight\">Waived with 2-year service agreement</span>",
+    "pkg3_note": "Setup investment <span class=\"pkg__setup-range\">CHF ~1,500</span> · <span class=\"pkg__highlight\">Waived with 2-year service agreement</span>",
     "pkg4_badge": "Premium",
     "pkg4_name_basis": "All-in",
     "pkg4_name_senioren": "Independent Living",
@@ -387,7 +388,7 @@
       "★ Priority Support"
     ],
     "pkg4_btn": "Request a quote",
-    "pkg4_note": "Setup investment <span class=\"pkg__setup-range\">CHF ~2000</span> · <span class=\"pkg__highlight\">Waived with 2-year service agreement</span>",
+    "pkg4_note": "Setup investment <span class=\"pkg__setup-range\">CHF ~2,000</span> · <span class=\"pkg__highlight\">Waived with 2-year service agreement</span>",
     "details_btn": "Details",
     "footer": "Final consumer prices in Swiss Francs, no VAT charged · Setup investment waived from Standard upwards with a 2-year agreement · <a href=\"#contact\" style=\"color:var(--forest);text-decoration:underline;\">Free consultation for everyone</a>",
     "disclaimer": "* wherever applicable",
@@ -481,7 +482,9 @@
     "ha_link": "More about Home Assistant in Switzerland →",
     "hub_note": "★ Data is processed locally. Remote access — whether by you or by us for support — is encrypted. Notifications are optional and may go through external services like Apple or Google.",
     "brands_lbl": "Compatible with devices from",
-    "brands_more": "and many more"
+    "brands_more": "and many more",
+    "catalog_count": "devices in the catalog – and growing",
+    "catalog_btn": "Check out the catalog →"
   },
   "about": {
     "eye": "About Koni",
@@ -814,7 +817,7 @@
     "out_kund2": "Walk-ins can see right away whether a chair is free.",
     "out_kund3": "No cameras at the chairs — the salon stays private.",
     "cost_price": "<span class=\"pkg__from\">CHF</span><span class=\"pkg__num\">199</span><span class=\"pkg__mo\">/month</span>",
-    "cost_note": "Setup investment ~CHF 1750 · waived with a 2-year service agreement · around 25 devices, no drilling",
+    "cost_note": "Setup investment ~CHF 1,750 · waived with a 2-year service agreement · around 25 devices, no drilling",
     "cta_t": "Is this right for your business?",
     "cta_b": "Take a closer look at the “All in” package, or book a free, no-obligation consultation.",
     "sol1_t": "Opening scene by booking calendar",

@@ -7,6 +7,7 @@
     "service": "Service",
     "app": "App",
     "new": "Neu",
+    "catalog": "Katalog",
     "packages": "Pakete",
     "intro": "Was ist Konihaus",
     "blog": "Blog",
@@ -307,7 +308,7 @@
       "Telefon-Support (Antwort innert 12h, Geschäftszeiten)"
     ],
     "pkg3_btn": "Offerte anfragen",
-    "pkg3_note": "Einrichtungsinvestition <span class=\"pkg__setup-range\">~CHF 1500</span> · <span class=\"pkg__highlight\">Entfällt bei 2-Jahres-Servicevertrag</span>",
+    "pkg3_note": "Einrichtungsinvestition <span class=\"pkg__setup-range\">~CHF 1’500</span> · <span class=\"pkg__highlight\">Entfällt bei 2-Jahres-Servicevertrag</span>",
     "pkg4_badge": "Premium",
     "pkg4_name_basis": "All-in",
     "pkg4_name_senioren": "Unabhängig Wohnen",
@@ -387,7 +388,7 @@
       "★ Prioritäts-Support"
     ],
     "pkg4_btn": "Offerte anfragen",
-    "pkg4_note": "Einrichtungsinvestition <span class=\"pkg__setup-range\">~CHF 2000</span> · <span class=\"pkg__highlight\">Entfällt bei 2-Jahres-Servicevertrag</span>",
+    "pkg4_note": "Einrichtungsinvestition <span class=\"pkg__setup-range\">~CHF 2’000</span> · <span class=\"pkg__highlight\">Entfällt bei 2-Jahres-Servicevertrag</span>",
     "details_btn": "Details",
     "footer": "Endkundenpreise in Schweizer Franken, keine MwSt. verrechnet · Einrichtungsinvestition entfällt ab Standard bei 2-Jahres-Vereinbarung · <a href=\"#contact\" style=\"color:var(--forest);text-decoration:underline;\">Kostenlose Beratung für alle</a>",
     "disclaimer": "* soweit zutreffend",
@@ -481,7 +482,9 @@
     "ha_link": "Mehr zu Home Assistant in der Schweiz →",
     "hub_note": "★ Daten werden lokal verarbeitet. Fernzugriff — egal ob durch Sie oder für den Support durch uns — ist verschlüsselt. Benachrichtigungen sind optional und laufen ggf. über externe Dienste wie Apple oder Google.",
     "brands_lbl": "Kompatibel mit Geräten von",
-    "brands_more": "und vielen mehr"
+    "brands_more": "und vielen mehr",
+    "catalog_count": "Geräte im Katalog – und es werden laufend mehr",
+    "catalog_btn": "Katalog ansehen →"
   },
   "about": {
     "eye": "Über Koni",
@@ -814,7 +817,7 @@
     "out_kund2": "Walk-ins sehen sofort, ob ein Stuhl frei ist.",
     "out_kund3": "Keine Kameras an den Stühlen — der Salon bleibt privat.",
     "cost_price": "<span class=\"pkg__from\">CHF</span><span class=\"pkg__num\">199</span><span class=\"pkg__mo\">/Monat</span>",
-    "cost_note": "Einrichtungsinvestition ~CHF 1750 · entfällt bei 2-Jahres-Servicevertrag · ca. 25 Geräte, ohne Bohren",
+    "cost_note": "Einrichtungsinvestition ~CHF 1’750 · entfällt bei 2-Jahres-Servicevertrag · ca. 25 Geräte, ohne Bohren",
     "cta_t": "Ist das etwas für Ihren Betrieb?",
     "cta_b": "Sehen Sie sich das Paket «All in» im Detail an, oder vereinbaren Sie eine kostenlose, unverbindliche Beratung.",
     "sol1_t": "Öffnungs-Szene nach Terminkalender",
