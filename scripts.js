@@ -1114,7 +1114,27 @@ function initLanguagePicker() {
   select.dispatchEvent(new Event("change", { bubbles: true }));
 }
 
+// ?q= link tracking: a visit that arrives with ?q=<link> (e.g. https://konihaus.ch/?q=electropartner) is reported once per link and browser session.
+// Stored by the collector in q-visits.json and shown in the Cockpit (no IP, no cookies). Runs only in a real browser, so mail scanners are not counted.
+const Q_VISIT_ENDPOINT = 'https://project-zovba.vercel.app/api/q-visit';
+function trackQVisit() {
+  try {
+    const q = (new URLSearchParams(location.search).get('q') || '').trim().toLowerCase();
+    if (!/^[a-z0-9][a-z0-9_-]{0,59}$/.test(q)) return;
+    const key = 'qvisit:' + q;
+    try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, '1'); } catch (e) { /* storage blocked: still count */ }
+    const m = location.pathname.match(/^\/(de|en)(\/|$)/);
+    fetch(Q_VISIT_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ q, language: m ? m[1] : (document.documentElement.lang || 'de').slice(0, 2), path: location.pathname }),
+      keepalive: true
+    }).catch(() => {});
+  } catch (e) { /* tracking must never break the page */ }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
+  trackQVisit();
 
   document.querySelectorAll('.why__item').forEach(e => {
     const art = e.getAttribute('data-why-item');
