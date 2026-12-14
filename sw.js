@@ -1,15 +1,13 @@
-const CACHE_NAME = 'konihaus-v3';
+const CACHE_NAME = 'konihaus-v4';
 const ASSETS_TO_CACHE = [
   '/',
   '/styles.css',
-  '/main.js',
+  '/scripts.js',
   '/favicon.svg',
-  '/logo.png',
+  '/images/logo.png',
   '/manifest.json',
   '/translations/de.json',
-  '/translations/en.json',
-  '/translations/fr.json',
-  '/translations/it.json'
+  '/translations/en.json'
 ];
 
 // Install event - cache assets
@@ -90,18 +88,11 @@ self.addEventListener('fetch', (event) => {
             return cachedResponse;
           }
 
-          // Return a fallback for HTML pages
-          if (event.request.headers.get('accept').includes('text/html')) {
+          // Return a fallback for HTML pages only; other files (manifest, scripts) fail normally instead of getting a text reply
+          if (event.request.mode === 'navigate') {
             return caches.match('/');
           }
-
-          return new Response('Offline - content not available', {
-            status: 503,
-            statusText: 'Service Unavailable',
-            headers: new Headers({
-              'Content-Type': 'text/plain'
-            })
-          });
+          return Response.error();
         });
       })
   );
