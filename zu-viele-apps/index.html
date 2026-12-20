@@ -157,7 +157,7 @@
               </ul>
             </li>
             <li class="has-sub">
-              <a href="/#packages" class="nav__parent" aria-haspopup="true"><span data-i18n="nav.service">Service</span><svg class="chev" width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></a>
+              <a href="/#prices" class="nav__parent" aria-haspopup="true"><span data-i18n="nav.service">Service</span><svg class="chev" width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></a>
               <ul class="nav__sub">
                 <li class="has-sub has-sub--nested">
                   <a href="/#services" class="nav__subparent" aria-haspopup="true"><span data-i18n="nav.services">Was ich mache</span><svg class="chev" width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></a>
@@ -180,7 +180,7 @@
                 <li><a href="/#devices" data-i18n="footer.col1_l2">Geräte &amp; Technik</a></li>
                 <li><a href="https://catalog.konihaus.ch/" data-i18n="nav.catalog">Katalog</a></li>
                 <li><a href="/home-assistant-schweiz" data-ha-link data-i18n="footer.col1_l5">Home Assistant Schweiz</a></li>
-                <li><a href="/#packages" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
+                <li><a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
                 <li><a href="/#faq" data-i18n="footer.col1_l3">Häufige Fragen</a></li>
                 <li><a href="/#contact" data-i18n="footer.col1_l4">Kontakt</a></li>
               </ul>
@@ -243,7 +243,7 @@
           <li><a href="/#devices" class="drawer-link" data-i18n="footer.col1_l2">Geräte &amp; Technik</a></li>
           <li><a href="https://catalog.konihaus.ch/" class="drawer-link" data-i18n="nav.catalog">Katalog</a></li>
           <li><a href="/home-assistant-schweiz" data-ha-link class="drawer-link" data-i18n="footer.col1_l5">Home Assistant Schweiz</a></li>
-          <li><a href="/#packages" class="drawer-link" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
+          <li><a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" class="drawer-link" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
           <li><a href="/#faq" class="drawer-link" data-i18n="footer.col1_l3">Häufige Fragen</a></li>
           <li><a href="/#contact" class="drawer-link" data-i18n="footer.col1_l4">Kontakt</a></li>
         </ul>
@@ -445,17 +445,25 @@
 
   <section class="example-cta-sec example-cta-sec--mieter">
     <div class="container">
-      <div class="example-cost reveal">
-        <div class="example-cost__lbl" data-i18n="beispiel_marc.cost_title">Die Kosten</div>
-        <div class="example-cost__price" data-i18n="beispiel_marc.cost_price" data-i18n-html="true"><span class="pkg__from">CHF</span><span class="pkg__num">109</span><span class="pkg__mo">/Monat</span></div>
-        <div class="example-cost__note" data-i18n="beispiel_marc.cost_note">Einrichtung geringer, da Geräte vorhanden — doch viele Geräte und individuelle Szenen und Automationen bleiben Aufwand · Ausbau jederzeit möglich</div>
+      <div class="example-cost example-cost--calc reveal">
+        <div class="example-cost__lbl" data-i18n="usecost.lbl">Beispielrechnung</div>
+        <div class="usecost">
+          <div class="usecost__main">
+            <span><span class="usecost__k" data-i18n="usecost.dev">Geräte</span> <b>CHF 150</b></span>
+            <span class="usecost__op">+</span>
+            <span><span class="usecost__k" data-i18n="usecost.inst">Installation</span> <b>CHF 1'200</b></span>
+            <span class="usecost__op">=</span>
+            <span class="usecost__total"><span class="usecost__k" data-i18n="usecost.total">einmalig</span> <b>CHF 1'350</b></span>
+          </div>
+          <div class="usecost__side"><span class="usecost__k" data-i18n="usecost.care">Betreuung, optional</span> <b>CHF 600 <span data-i18n="usecost.yr">/ Jahr</span></b></div>
+        </div>
+        <div class="example-cost__note" data-i18n="beispiel_marc.cost_note">Geräte sind schon vorhanden, nur ein Hub kommt dazu · Einrichtung rund 10 Std. à CHF 120</div>
+        <div class="example-cost__note" data-i18n="usecost.foot">Theoretisches Beispiel mit Richtwerten. Ihre persönliche Offerte führt jedes Gerät einzeln auf, zum Festpreis.</div>
       </div>
       <h2 class="example-cta__t reveal" data-i18n="beispiel_marc.cta_t">Ist das etwas für Ihre Situation?</h2>
-      <p class="example-cta__b reveal d1" data-i18n="beispiel_marc.cta_b">Sehen Sie sich das Paket
-        «Smart Living» im Detail an, oder vereinbaren Sie eine kostenlose, unverbindliche Beratung.</p>
+      <p class="example-cta__b reveal d1" data-i18n="usecost.cta_b">Sehen Sie, wie der Preis entsteht, oder vereinbaren Sie eine kostenlose, unverbindliche Beratung.</p>
       <div class="example-cta__btns reveal d2">
-        <a href="/?pkg=mieter-4#packages" class="btn btn-primary" data-i18n="beispiel_marc.cta_btn1">Paket
-          ansehen</a>
+        <a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" class="btn btn-primary" data-i18n="usecost.cta_btn">So entsteht der Preis →</a>
         <a href="/?pkg=mieter-4#contact" class="btn btn-ghost" data-i18n="beispiel_marc.cta_btn2">Kostenlose
           Beratung</a>
       </div>
@@ -557,7 +565,7 @@
             <li><a href="/#services" data-i18n="footer.col1_l0">Was ich mache</a></li>
             <li><a href="/#devices" data-i18n="footer.col1_l2">Geräte &amp; Technik</a></li>
             <li><a href="/home-assistant-schweiz" data-ha-link data-i18n="footer.col1_l5">Home Assistant Schweiz</a></li>
-            <li><a href="/#packages" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
+            <li><a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
             <li><a href="https://app.konihaus.ch" target="_blank" rel="noopener"><span data-i18n="nav.app">App</span><span class="nav__badge" data-i18n="nav.new">Neu</span></a></li>
             <li><a href="https://catalog.konihaus.ch/"><span data-i18n="nav.catalog">Katalog</span><span class="nav__badge" data-i18n="nav.new">Neu</span></a></li>
           </ul>
