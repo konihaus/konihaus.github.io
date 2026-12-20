@@ -108,7 +108,7 @@
       "name": "Pakete ansehen",
       "short_name": "Pakete",
       "description": "Entdecken Sie unsere Smart Home Pakete",
-      "url": "/#packages",
+      "url": "/#prices",
       "icons": [
         {
           "src": "/assets/icon-192.png",

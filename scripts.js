@@ -388,7 +388,7 @@ function keepHashInView() {
   const id = decodeURIComponent(location.hash.slice(1));
   if (!id || window.__hashAligned) return;
   const target = document.getElementById(id);
-  if (!target || /^(packages)$/.test(id)) return; // #packages has its own handling
+  if (!target || /^(prices)$/.test(id)) return; // #prices has its own handling
   let touched = false;
   const stop = () => { touched = true; };
   ['wheel', 'touchmove', 'keydown', 'mousedown'].forEach((ev) => window.addEventListener(ev, stop, { once: true, passive: true }));
@@ -619,7 +619,7 @@ function applyDeepLinkedPackage() {
   const currentHash = window.location.hash.slice(1); 
   if (!currentHash) return;
 
-  if(currentHash === 'packages') {
+  if(currentHash === 'prices') {
     requestAnimationFrame(() => {
       const card = document.querySelectorAll('.pkg-grid > .pkg')[tier - 1];
       if (!card) return;

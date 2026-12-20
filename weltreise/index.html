@@ -157,7 +157,7 @@
               </ul>
             </li>
             <li class="has-sub">
-              <a href="/#packages" class="nav__parent" aria-haspopup="true"><span data-i18n="nav.service">Service</span><svg class="chev" width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></a>
+              <a href="/#prices" class="nav__parent" aria-haspopup="true"><span data-i18n="nav.service">Service</span><svg class="chev" width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></a>
               <ul class="nav__sub">
                 <li class="has-sub has-sub--nested">
                   <a href="/#services" class="nav__subparent" aria-haspopup="true"><span data-i18n="nav.services">Was ich mache</span><svg class="chev" width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></a>
@@ -180,7 +180,7 @@
                 <li><a href="/#devices" data-i18n="footer.col1_l2">Geräte &amp; Technik</a></li>
                 <li><a href="https://catalog.konihaus.ch/" data-i18n="nav.catalog">Katalog</a></li>
                 <li><a href="/home-assistant-schweiz" data-ha-link data-i18n="footer.col1_l5">Home Assistant Schweiz</a></li>
-                <li><a href="/#packages" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
+                <li><a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
                 <li><a href="/#faq" data-i18n="footer.col1_l3">Häufige Fragen</a></li>
                 <li><a href="/#contact" data-i18n="footer.col1_l4">Kontakt</a></li>
               </ul>
@@ -243,7 +243,7 @@
           <li><a href="/#devices" class="drawer-link" data-i18n="footer.col1_l2">Geräte &amp; Technik</a></li>
           <li><a href="https://catalog.konihaus.ch/" class="drawer-link" data-i18n="nav.catalog">Katalog</a></li>
           <li><a href="/home-assistant-schweiz" data-ha-link class="drawer-link" data-i18n="footer.col1_l5">Home Assistant Schweiz</a></li>
-          <li><a href="/#packages" class="drawer-link" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
+          <li><a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" class="drawer-link" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
           <li><a href="/#faq" class="drawer-link" data-i18n="footer.col1_l3">Häufige Fragen</a></li>
           <li><a href="/#contact" class="drawer-link" data-i18n="footer.col1_l4">Kontakt</a></li>
         </ul>
@@ -319,7 +319,7 @@
   <section class="example-section example-section--alt">
     <div class="container example-mid">
       <div class="example-h2-row"><div class="example-badge"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 4l7 2.6v5.3c0 4.4-3 8.2-7 9.3-4-1.1-7-4.9-7-9.3V6.6L12 4z" stroke="var(--parchment)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 12.3l2 2 4-4.4" stroke="var(--parchment)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h2 class="example-h2 reveal" data-i18n="beispiel_hans.qa_title">Auf jede Sorge eine Antwort</h2></div>
-      <p class="example-p reveal d1" data-i18n="beispiel_peter.sol_intro">Peter und Helene erhalten eine persönliche Offerte von rund CHF 139 pro Monat, in Linie mit unserem Paket Advanced (ab CHF 139), plus eine einmalige Investition von rund CHF 1’700 für Hardware, Installation und Einführung.</p>
+      <p class="example-p reveal d1" data-i18n="beispiel_peter.sol_intro">Peter und Helene erhalten eine persönliche Offerte mit Festpreis: rund CHF 2’260 einmalig für Hardware, Installation und Einführung. Die Betreuung ist optional.</p>
       <div class="story-qa">
         <div class="story-qa__card reveal d1">
           <h3 class="story-qa__q" data-i18n="beispiel_peter.q1">Was, wenn ein Rohr leckt?</h3>
@@ -402,10 +402,20 @@
   <!-- COST + CTA -->
   <section class="example-cta-sec">
     <div class="container">
-      <div class="example-cost reveal">
-        <div class="example-cost__lbl" data-i18n="beispiel_hans.cost_title">Die Kosten</div>
-        <div class="example-cost__price" data-i18n="beispiel_peter.cost_price" data-i18n-html="true"><span class="pkg__from">CHF</span><span class="pkg__num">139</span><span class="pkg__mo">/Monat</span></div>
-        <div class="example-cost__note" data-i18n="beispiel_peter.cost_note">Hardware, Installation und Einführung einmalig ~CHF 1’700 · 6 Monate gesamt ~CHF 2’550 · keine Mindestlaufzeit</div>
+      <div class="example-cost example-cost--calc reveal">
+        <div class="example-cost__lbl" data-i18n="usecost.lbl">Beispielrechnung</div>
+        <div class="usecost">
+          <div class="usecost__main">
+            <span><span class="usecost__k" data-i18n="usecost.dev">Geräte</span> <b>CHF 1'300</b></span>
+            <span class="usecost__op">+</span>
+            <span><span class="usecost__k" data-i18n="usecost.inst">Installation</span> <b>CHF 960</b></span>
+            <span class="usecost__op">=</span>
+            <span class="usecost__total"><span class="usecost__k" data-i18n="usecost.total">einmalig</span> <b>CHF 2'260</b></span>
+          </div>
+          <div class="usecost__side"><span class="usecost__k" data-i18n="usecost.care">Betreuung, optional</span> <b>CHF 600 <span data-i18n="usecost.yr">/ Jahr</span></b></div>
+        </div>
+        <div class="example-cost__note" data-i18n="beispiel_peter.cost_note">Installation und Einführung rund 8 Std. à CHF 120 · keine Mindestlaufzeit</div>
+        <div class="example-cost__note" data-i18n="usecost.foot">Theoretisches Beispiel mit Richtwerten. Ihre persönliche Offerte führt jedes Gerät einzeln auf, zum Festpreis.</div>
       </div>
       <h2 class="example-cta__t reveal" data-i18n="beispiel_peter.cta_t">Planen Sie eine längere Abwesenheit?</h2>
       <p class="example-cta__b reveal d1" data-i18n="beispiel_hans.p_cta_b">Vereinbaren Sie ein kostenloses, unverbindliches Gespräch, am Telefon oder per WhatsApp. Danach komme ich bei Ihnen vorbei, schaue mir alles vor Ort an und erstelle Ihre persönliche Offerte.</p>
@@ -413,7 +423,7 @@
         <a href="/?pkg=basis-3#contact" class="btn btn-primary" data-i18n="beispiel_hans.cta_btn2">Kostenlose Beratung</a>
         <a href="https://wa.me/41782379685" class="btn btn-ghost" target="_blank" rel="noopener noreferrer" data-i18n="beispiel_hans.cta_btn_wa">Per WhatsApp schreiben</a>
       </div>
-      <a href="/?pkg=basis-3#packages" class="story-cta-link reveal d2" data-i18n="beispiel_peter.cta_pkg_link">Paket «Advanced» ansehen</a>
+      <a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" class="story-cta-link reveal d2" data-i18n="usecost.cta_link">So entsteht der Preis →</a>
       <a href="https://wa.me/?text=https%3A%2F%2Fkonihaus.ch%2Fweltreise%2F" id="story-share" class="story-share reveal d3" target="_blank" rel="noopener noreferrer"><span data-i18n="beispiel_hans.share_label">Mit der Familie teilen</span></a>
       <a href="/#examples" class="example-back-link reveal d3" data-i18n="beispiel_hans.back">← Zurück zu den Beispielen</a>
     </div>
@@ -514,7 +524,7 @@
             <li><a href="/#services" data-i18n="footer.col1_l0">Was ich mache</a></li>
             <li><a href="/#devices" data-i18n="footer.col1_l2">Geräte &amp; Technik</a></li>
             <li><a href="/home-assistant-schweiz" data-ha-link data-i18n="footer.col1_l5">Home Assistant Schweiz</a></li>
-            <li><a href="/#packages" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
+            <li><a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
             <li><a href="https://app.konihaus.ch" target="_blank" rel="noopener"><span data-i18n="nav.app">App</span><span class="nav__badge" data-i18n="nav.new">Neu</span></a></li>
             <li><a href="https://catalog.konihaus.ch/"><span data-i18n="nav.catalog">Katalog</span><span class="nav__badge" data-i18n="nav.new">Neu</span></a></li>
           </ul>

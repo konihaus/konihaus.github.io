@@ -158,7 +158,7 @@
               </ul>
             </li>
             <li class="has-sub">
-              <a href="/#packages" class="nav__parent" aria-haspopup="true"><span data-i18n="nav.service">Service</span><svg class="chev" width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></a>
+              <a href="/#prices" class="nav__parent" aria-haspopup="true"><span data-i18n="nav.service">Service</span><svg class="chev" width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></a>
               <ul class="nav__sub">
                 <li class="has-sub has-sub--nested">
                   <a href="/#services" class="nav__subparent" aria-haspopup="true"><span data-i18n="nav.services">Was ich mache</span><svg class="chev" width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></a>
@@ -181,7 +181,7 @@
                 <li><a href="/#devices" data-i18n="footer.col1_l2">Geräte &amp; Technik</a></li>
                 <li><a href="https://catalog.konihaus.ch/" data-i18n="nav.catalog">Katalog</a></li>
                 <li><a href="/home-assistant-schweiz" data-ha-link data-i18n="footer.col1_l5">Home Assistant Schweiz</a></li>
-                <li><a href="/#packages" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
+                <li><a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
                 <li><a href="/#faq" data-i18n="footer.col1_l3">Häufige Fragen</a></li>
                 <li><a href="/#contact" data-i18n="footer.col1_l4">Kontakt</a></li>
               </ul>
@@ -244,7 +244,7 @@
           <li><a href="/#devices" class="drawer-link" data-i18n="footer.col1_l2">Geräte &amp; Technik</a></li>
           <li><a href="https://catalog.konihaus.ch/" class="drawer-link" data-i18n="nav.catalog">Katalog</a></li>
           <li><a href="/home-assistant-schweiz" data-ha-link class="drawer-link" data-i18n="footer.col1_l5">Home Assistant Schweiz</a></li>
-          <li><a href="/#packages" class="drawer-link" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
+          <li><a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" class="drawer-link" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
           <li><a href="/#faq" class="drawer-link" data-i18n="footer.col1_l3">Häufige Fragen</a></li>
           <li><a href="/#contact" class="drawer-link" data-i18n="footer.col1_l4">Kontakt</a></li>
         </ul>
@@ -339,7 +339,7 @@
     <div class="container">
       <div class="story-steps-head">
       <div class="example-h2-row"><div class="example-badge badge--ferien"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="5.5" width="16" height="14" rx="2" stroke="var(--parchment)" stroke-width="1.6"/><path d="M4 9.5h16M8 3.5v3M16 3.5v3" stroke="var(--parchment)" stroke-width="1.6" stroke-linecap="round"/><path d="M9 14l2 2 4-4.4" stroke="var(--parchment)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h2 class="example-h2 reveal" data-i18n="beispiel_inge.sol_title">Der Buchungskalender steuert das Haus</h2></div>
-      <p class="example-p reveal d1" data-i18n="beispiel_inge.sol_intro">Statt einzelner Geräte richtet Koni einen Ablauf ein, der dem Buchungskalender folgt. Inge erhält dafür eine persönliche Offerte von rund CHF 109 pro Monat — zwischen unseren Paketen Ferienhaus-Sicherheit (ab CHF 79) und Ferienfrieden (ab CHF 139).</p>
+      <p class="example-p reveal d1" data-i18n="beispiel_inge.sol_intro">Statt einzelner Geräte richtet Koni einen Ablauf ein, der dem Buchungskalender folgt. Inge erhält dafür eine persönliche Offerte mit Festpreis: rund CHF 1’640 einmalig, die Betreuung ist optional.</p>
       </div>
       <ol class="story-steps">
         <li class="story-steps__item reveal d1">
@@ -472,17 +472,25 @@
 
   <section class="example-cta-sec example-cta-sec--ferien">
     <div class="container">
-      <div class="example-cost reveal">
-        <div class="example-cost__lbl" data-i18n="beispiel_inge.cost_title">Die Kosten</div>
-        <div class="example-cost__price" data-i18n="beispiel_inge.cost_price" data-i18n-html="true"><span class="pkg__from">CHF</span><span class="pkg__num">109</span><span class="pkg__mo">/Monat</span></div>
-        <div class="example-cost__note" data-i18n="beispiel_inge.cost_note">Einrichtungsinvestition ~CHF 850 · entfällt bei 2-Jahres-Servicevertrag</div>
+      <div class="example-cost example-cost--calc reveal">
+        <div class="example-cost__lbl" data-i18n="usecost.lbl">Beispielrechnung</div>
+        <div class="usecost">
+          <div class="usecost__main">
+            <span><span class="usecost__k" data-i18n="usecost.dev">Geräte</span> <b>CHF 800</b></span>
+            <span class="usecost__op">+</span>
+            <span><span class="usecost__k" data-i18n="usecost.inst">Installation</span> <b>CHF 840</b></span>
+            <span class="usecost__op">=</span>
+            <span class="usecost__total"><span class="usecost__k" data-i18n="usecost.total">einmalig</span> <b>CHF 1'640</b></span>
+          </div>
+          <div class="usecost__side"><span class="usecost__k" data-i18n="usecost.care">Betreuung, optional</span> <b>CHF 600 <span data-i18n="usecost.yr">/ Jahr</span></b></div>
+        </div>
+        <div class="example-cost__note" data-i18n="beispiel_inge.cost_note">Installation rund 7 Std. à CHF 120 · der Ablauf folgt dem Buchungskalender</div>
+        <div class="example-cost__note" data-i18n="usecost.foot">Theoretisches Beispiel mit Richtwerten. Ihre persönliche Offerte führt jedes Gerät einzeln auf, zum Festpreis.</div>
       </div>
       <h2 class="example-cta__t reveal" data-i18n="beispiel_inge.cta_t">Ist das etwas für Ihre Situation?</h2>
-      <p class="example-cta__b reveal d1" data-i18n="beispiel_inge.cta_b">Sehen Sie sich das Paket
-        «Ferienfrieden» im Detail an, oder vereinbaren Sie eine kostenlose, unverbindliche Beratung.</p>
+      <p class="example-cta__b reveal d1" data-i18n="usecost.cta_b">Sehen Sie, wie der Preis entsteht, oder vereinbaren Sie eine kostenlose, unverbindliche Beratung.</p>
       <div class="example-cta__btns reveal d2">
-        <a href="/?pkg=ferienhaus-3#packages" class="btn btn-primary" data-i18n="beispiel_inge.cta_btn1">Paket
-          ansehen</a>
+        <a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" class="btn btn-primary" data-i18n="usecost.cta_btn">So entsteht der Preis →</a>
         <a href="/?pkg=ferienhaus-3#contact" class="btn btn-ghost" data-i18n="beispiel_inge.cta_btn2">Kostenlose
           Beratung</a>
       </div>
@@ -585,7 +593,7 @@
             <li><a href="/#services" data-i18n="footer.col1_l0">Was ich mache</a></li>
             <li><a href="/#devices" data-i18n="footer.col1_l2">Geräte &amp; Technik</a></li>
             <li><a href="/home-assistant-schweiz" data-ha-link data-i18n="footer.col1_l5">Home Assistant Schweiz</a></li>
-            <li><a href="/#packages" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
+            <li><a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
             <li><a href="https://app.konihaus.ch" target="_blank" rel="noopener"><span data-i18n="nav.app">App</span><span class="nav__badge" data-i18n="nav.new">Neu</span></a></li>
             <li><a href="https://catalog.konihaus.ch/"><span data-i18n="nav.catalog">Katalog</span><span class="nav__badge" data-i18n="nav.new">Neu</span></a></li>
           </ul>

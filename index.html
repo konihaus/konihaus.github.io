@@ -207,7 +207,7 @@
               </ul>
             </li>
             <li class="has-sub">
-              <a href="#packages" class="nav__parent" aria-haspopup="true"><span data-i18n="nav.service">Service</span><svg class="chev" width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></a>
+              <a href="#prices" class="nav__parent" aria-haspopup="true"><span data-i18n="nav.service">Service</span><svg class="chev" width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></a>
               <ul class="nav__sub">
                 <li class="has-sub has-sub--nested">
                   <a href="#services" class="nav__subparent" aria-haspopup="true"><span data-i18n="nav.services">Was ich mache</span><svg class="chev" width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></a>
@@ -230,7 +230,7 @@
                 <li><a href="#devices" data-i18n="footer.col1_l2">Geräte &amp; Technik</a></li>
                 <li><a href="https://catalog.konihaus.ch/" data-i18n="nav.catalog">Katalog</a></li>
                 <li><a href="/home-assistant-schweiz" data-ha-link data-i18n="footer.col1_l5">Home Assistant Schweiz</a></li>
-                <li><a href="#packages" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
+                <li><a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
                 <li><a href="#faq" data-i18n="footer.col1_l3">Häufige Fragen</a></li>
                 <li><a href="#contact" data-i18n="footer.col1_l4">Kontakt</a></li>
               </ul>
@@ -293,7 +293,7 @@
           <li><a href="#devices" class="drawer-link" data-i18n="footer.col1_l2">Geräte &amp; Technik</a></li>
           <li><a href="https://catalog.konihaus.ch/" class="drawer-link" data-i18n="nav.catalog">Katalog</a></li>
           <li><a href="/home-assistant-schweiz" data-ha-link class="drawer-link" data-i18n="footer.col1_l5">Home Assistant Schweiz</a></li>
-          <li><a href="#packages" class="drawer-link" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
+          <li><a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" class="drawer-link" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
           <li><a href="#faq" class="drawer-link" data-i18n="footer.col1_l3">Häufige Fragen</a></li>
           <li><a href="#contact" class="drawer-link" data-i18n="footer.col1_l4">Kontakt</a></li>
         </ul>
@@ -322,7 +322,7 @@
         <p class="hero__sub" data-i18n="hero.sub">Koni von Konihaus installiert und betreut Ihr Smarthome in der Schweiz — plattformunabhängig, lokal, ohne Ökosystem-Zwang. Für alle, die es sich zu Hause einfacher wünschen: Mieter, Eigentümer, Familien, Senioren und Ferienhausbesitzer.</p>
         <div class="hero__actions">
           <a href="#contact" class="btn btn-primary" data-i18n="hero.cta1">Kostenlose Beratung →</a>
-          <a href="#packages" class="btn btn-ghost" data-i18n="hero.cta2">Pakete ansehen</a>
+          <a href="#prices" class="btn btn-ghost" data-i18n="hero.cta2">Pakete ansehen</a>
         </div>
       </div>
     </div>
@@ -478,7 +478,7 @@
       <aside class="services__partner reveal d2">
         <h3 class="services__partner-t" data-i18n="services.partner_t">Ein Ansprechpartner — auch wenn Fachleute nötig sind.</h3>
         <p class="services__partner-b" data-i18n="services.partner_b">Manche Arbeiten gehören in die Hände von Fachleuten: Anschlüsse an der festen Elektroinstallation, neue Leitungen oder bauliche Arbeiten. Dafür ziehe ich geprüfte Fachbetriebe bei, etwa konzessionierte Elektroinstallateure. Sie erhalten trotzdem eine Offerte, ich koordiniere alles, und Sie sprechen weiterhin nur mit mir.</p>
-        <p class="services__note" data-i18n="services.pricing_note" data-i18n-html="true">Viele dieser Leistungen stecken bereits in den <a href="#packages">Paketen</a>. Grössere Projekte wie Netzwerk, Multiroom-Audio oder Heimkino offeriere ich einzeln — auf Wunsch mit laufender Betreuung.</p>
+        <p class="services__note" data-i18n="services.pricing_note" data-i18n-html="true">Jede Leistung offeriere ich mit Festpreis: Geräte und Installation einzeln aufgeführt, auf Wunsch mit Systembetreuung. <a href="/preise/">So entsteht der Preis</a></p>
       </aside>
       <div style="text-align: center; margin-top: 2rem;">
       <a href="#process" class="examples__link reveal d3"><span data-i18n="examples.link">So funktioniert's</span> <svg width="16"
@@ -792,178 +792,44 @@
     </div>
   </section>
 
-<!-- PACKAGES -->
-  <section class="packages" id="packages">
+<!-- PRICING (replaces the former packages block; anchor renamed from #packages; old links still land here) -->
+  <section class="pricing" id="prices">
+    <span id="preise" class="services__anchor" aria-hidden="true"></span>
+    <span id="packages" class="services__anchor" aria-hidden="true"></span><!-- old /#packages links (flyers, mails) still land here -->
     <div class="container">
       <div class="sec-center">
-        <p class="sec-eye reveal" data-i18n="packages.eye">Preise & Pakete</p>
+        <p class="sec-eye reveal" data-i18n="pricing.eye">Preise</p>
+        <h2 class="sec-h reveal d1" data-i18n="pricing.h2" data-i18n-html="true">Klare Preise.<br><em>Einmal bezahlt. Ihr System.</em></h2>
+        <p class="reveal d2" data-i18n="pricing.sub">Sie erhalten eine Offerte mit Festpreis: jedes Gerät einzeln aufgeführt, dazu die Installation und Einrichtung. Die Geräte gehören Ihnen. Wenn Sie möchten, kümmere ich mich danach mit der Systembetreuung darum, dass alles zuverlässig weiterläuft.</p>
       </div>
-      <div class="sec-center">
-        <h2 class="sec-h reveal d1">
-          <span class="pkg-title" data-i18n="packages.h2_basis" data-i18n-html="true">Beispiel-Pakete<br><em>für Ihr
-            Zuhause.</em></span>
-        </h2>
-        <p class="reveal d2" data-i18n="packages.sub">Jedes Zuhause ist anders, darum wird jede Offerte individuell erstellt. Diese typischen Konfigurationen geben Ihnen vorab eine Preisorientierung. Installation, Einrichtung und laufende Fernbetreuung sind immer inklusive — ohne versteckte Kosten.</p>
+
+      <div class="pricing__cards">
+        <article class="pricing__card reveal">
+          <span class="pricing__num">1</span>
+          <h3 class="pricing__t" data-i18n="pricing.c1_t">Geräte</h3>
+          <p class="pricing__b" data-i18n="pricing.c1_b">Zum Ladenpreis, jedes Gerät einzeln in der Offerte. Defekt in der Garantiezeit? Ich organisiere den Ersatz und richte ihn neu ein.</p>
+          <p class="pricing__tag" data-i18n="pricing.c1_tag">einmalig</p>
+        </article>
+        <article class="pricing__card reveal d1">
+          <span class="pricing__num">2</span>
+          <h3 class="pricing__t" data-i18n="pricing.c2_t">Installation &amp; Einrichtung</h3>
+          <p class="pricing__b" data-i18n="pricing.c2_b">Montage, Einrichtung der Zentrale und Ihre Automationen. Nach Gerätetyp und Aufwand berechnet und fix offeriert.</p>
+          <p class="pricing__tag" data-i18n="pricing.c2_tag">einmalig · CHF 120 pro Stunde</p>
+        </article>
+        <article class="pricing__card pricing__card--care reveal d2">
+          <span class="pricing__num">3</span>
+          <h3 class="pricing__t" data-i18n="pricing.c3_t">Systembetreuung</h3>
+          <p class="pricing__b" data-i18n="pricing.c3_b">Überwachung, Updates, Sicherungen in die Schweizer Cloud und ein Besuch pro Jahr. Freiwillig, jährlich verrechnet.</p>
+          <p class="pricing__tag" data-i18n="pricing.c3_tag">optional · ab CHF 29 pro Monat</p>
+        </article>
       </div>
-      <div class="pkg-tabs">
-        <button class="pkg-tab active" data-audience="basis" data-i18n="packages.tab1">Generic packages</button>
-        <button class="pkg-tab" data-audience="mieter" data-i18n="packages.tab2">Für Mieter</button>
-        <button class="pkg-tab" data-audience="senioren" data-i18n="packages.tab3">Für Senioren</button>
-        <button class="pkg-tab" data-audience="ferienhaus" data-i18n="packages.tab4">Für Ferienhäuser</button>
+
+
+      <div class="svcpage__actions svcpage__actions--center pricing__actions reveal">
+        <a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" class="btn btn-primary" data-i18n="pricing.cta1">So entsteht der Preis →</a>
+        <a href="#contact" class="btn btn-ghost" data-i18n="pricing.cta2">Kostenlose Erstberatung</a>
       </div>
-      <div class="pkg-grid">
-        <!-- Starter (NEW – simplest offering) -->
-        <div class="pkg reveal d1">
-          <div class="pkg__top">
-            <span class="pkg__badge badge-d" data-i18n="packages.pkg1_badge">Starter</span>
-            <div class="pkg__name" data-basis="Basis" data-senioren="Daily Check" data-mieter="Miet-Start"
-              data-ferienhaus="Holiday Watch">Basis</div>
-            <p class="pkg__tag" data-basis="Der einfachste Einstieg" data-senioren="Aktivität im Blick behalten"
-              data-mieter="Einfacher Einstieg ohne Umbau" data-ferienhaus="Präsenz und Zutritt im Blick">Der einfachste Einstieg</p>
-            <p class="pkg__assume" data-i18n="packages.pkg1_assume">Typisch für eine 1–2-Zimmer-Wohnung · ca. 7 Geräte</p>
-            <div class="pkg__ext">
-              <div class="pkg__pr"><span class="pkg__from" data-i18n="packages.pkg_from">ab CHF</span></div>
-            </div>
-            <div class="pkg__ext">
-              <div class="pkg__pr"><span class="pkg__num">39</span><span class="pkg__mo" data-i18n="packages.pkg_mo">/Monat</span></div>
-            </div>
-          </div>
-          <div class="pkg__body">
-            <ul class="pkg__outcomes"></ul>
-            <button type="button" class="pkg__toggle" aria-expanded="false" aria-controls="pkg-details-1">
-              <span data-i18n="packages.details_btn">Details</span>
-            </button>
-            <div class="pkg__details" id="pkg-details-1" hidden>
-              <p class="pkg__includes"></p>
-              <ul class="pkg__list pkg-1"></ul>
-            </div>
-            <button type="button" class="pkg__btn btn-pkg-d" data-i18n="packages.pkg1_btn" data-request-pkg>Offerte anfragen</button>
-            <p class="pkg__note" data-i18n="packages.pkg1_note" data-i18n-html="true">Hardware und Einrichtung einmalig <span class="pkg__setup-range">~CHF 500</span> · <span class="pkg__highlight">Keine Mindestlaufzeit</span></p>
-          </div>
-        </div>
-        <!-- Essential -->
-        <div class="pkg reveal d2">
-          <div class="pkg__top">
-            <span class="pkg__badge badge-d" data-i18n="packages.pkg2_badge">Essential</span>
-            <span class="pkg__discount-badge" data-i18n="qr.banner" hidden>🎁 10% Rabatt im 1. Jahr</span>
-            <div class="pkg__name" data-basis="Standard" data-senioren="Safe at Home" data-mieter="Miet-Sicherheit"
-              data-ferienhaus="Holiday Security">Standard</div>
-            <p class="pkg__tag" data-basis="Einstieg ins Smart Home" data-senioren="Sicherheit und Grundfunktionen"
-              data-mieter="Sichere Vermögenswerte schützen" data-ferienhaus="Grundschutz für Ferienhäuser">Einstieg ins
-              Smart Home</p>
-            <p class="pkg__assume" data-i18n="packages.pkg2_assume">Typisch für eine 3-Zimmer-Wohnung · ca. 8 Geräte</p>
-            <div class="pkg__ext">
-              <div class="pkg__pr">
-                <span class="pkg__from" data-i18n="packages.pkg_from">ab CHF</span>
-                <span class="pkg__num discount pkg__num-strike" hidden>79</span>
-              </div>
-              <div class="pkg__pr">
-                <span class="pkg__num nodiscount">79</span>
-                <span class="pkg__num discount" hidden>71.10</span>
-                <span class="pkg__mo" data-i18n="packages.pkg_mo">/Monat</span>
-              </div>
-            </div>
-          </div>
-          <div class="pkg__body">
-            <ul class="pkg__outcomes"></ul>
-            <button type="button" class="pkg__toggle" aria-expanded="false" aria-controls="pkg-details-2">
-              <span data-i18n="packages.details_btn">Details</span>
-            </button>
-            <div class="pkg__details" id="pkg-details-2" hidden>
-              <p class="pkg__includes"></p>
-              <ul class="pkg__list pkg-2"></ul>
-            </div>
-            <button type="button" class="pkg__btn btn-pkg-d" data-i18n="packages.pkg2_btn" data-request-pkg>Offerte anfragen</button>
-            <p class="pkg__note" data-i18n="packages.pkg2_note" data-i18n-html="true">Einrichtungsinvestition <span class="pkg__setup-range">~CHF 500-700</span> · <span class="pkg__highlight">Entfällt bei 2-Jahres-Servicevertrag</span></p>
-          </div>
-        </div>
-        <!-- Featured -->
-        <div class="pkg pkg-featured reveal d3">
-          <div class="pkg__top">
-            <span class="pkg__badge badge-f" data-i18n="packages.pkg3_badge">Empfohlen</span>
-            <span class="pkg__discount-badge" data-i18n="qr.banner" hidden>🎁 10% Rabatt im 1. Jahr</span>
-            <div class="pkg__name" data-basis="Advanced" data-senioren="Peace of Mind" data-mieter="Umfassender Schutz"
-              data-ferienhaus="Holiday Peace of Mind">Advanced</div>
-            <p class="pkg__tag" data-basis="Umfassende Smart-Home Lösung"
-              data-senioren="Vollständige Überwachung & Kontrolle" data-mieter="Kompletter Schutz und Monitoring"
-              data-ferienhaus="Überwachung und Kontrolle">Umfassende Smart-Home Lösung</p>
-            <p class="pkg__assume" data-i18n="packages.pkg3_assume">Typisch für ein Einfamilienhaus · ca. 12–15 Geräte</p>
-            <div class="pkg__ext">
-              <div class="pkg__pr">
-                <span class="pkg__from" data-i18n="packages.pkg_from">ab CHF</span>
-                <span class="pkg__num discount pkg__num-strike" hidden>139</span>
-              </div>
-              <div class="pkg__pr">
-                <span class="pkg__num nodiscount">139</span>
-                <span class="pkg__num discount" hidden>125.10</span>
-                <span class="pkg__mo" data-i18n="packages.pkg_mo">/Monat</span>
-              </div>
-            </div>
-          </div>
-          <div class="pkg__body">
-            <ul class="pkg__outcomes"></ul>
-            <button type="button" class="pkg__toggle" aria-expanded="false" aria-controls="pkg-details-3">
-              <span data-i18n="packages.details_btn">Details</span>
-            </button>
-            <div class="pkg__details" id="pkg-details-3" hidden>
-              <p class="pkg__includes"></p>
-              <ul class="pkg__list pkg-3"></ul>
-            </div>
-            <button type="button" class="pkg__btn btn-pkg-f" data-i18n="packages.pkg3_btn" data-request-pkg>Offerte anfragen</button>
-            <p class="pkg__note" data-i18n="packages.pkg3_note" data-i18n-html="true">Einrichtungsinvestition <span class="pkg__setup-range">~CHF 1000-1500</span> · <span class="pkg__highlight">Entfällt bei 2-Jahres-Servicevertrag</span></p>
-          </div>
-        </div>
-        <!-- Premium -->
-        <div class="pkg pkg-premium reveal d4">
-          <div class="pkg__top">
-            <span class="pkg__badge badge-d" data-i18n="packages.pkg4_badge">Premium</span>
-            <span class="pkg__discount-badge" data-i18n="qr.banner" hidden>🎁 10% Rabatt im 1. Jahr</span>
-            <div class="pkg__name" data-basis="All in" data-senioren="Independent Living" data-mieter="Smart Living"
-              data-ferienhaus="Holiday Complete">All in</div>
-            <p class="pkg__tag" data-basis="Komplette Smart-Home Lösung" data-senioren="Vollständig ausgestattet"
-              data-mieter="Intelligentes Wohnen vollständig" data-ferienhaus="Komplette Smart-Home Lösung">Komplette
-              Smart-Home Lösung</p>
-            <p class="pkg__assume" data-i18n="packages.pkg4_assume">Typisch für ein grosses Haus · ca. 20 Geräte und individuelle Automationen</p>
-            <div class="pkg__ext">
-              <div class="pkg__pr">
-                <span class="pkg__from" data-i18n="packages.pkg_from">ab CHF</span>
-                <span class="pkg__num discount pkg__num-strike" hidden>249</span>
-              </div>
-              <div class="pkg__pr">
-                <span class="pkg__num nodiscount">249</span>
-                <span class="pkg__num discount" hidden>224.10</span>
-                <span
-                class="pkg__mo" data-i18n="packages.pkg_mo">/Monat</span>
-              </div>
-            </div>
-          </div>
-          <div class="pkg__body">
-            <ul class="pkg__outcomes"></ul>
-            <button type="button" class="pkg__toggle" aria-expanded="false" aria-controls="pkg-details-4">
-              <span data-i18n="packages.details_btn">Details</span>
-            </button>
-            <div class="pkg__details" id="pkg-details-4" hidden>
-              <p class="pkg__includes"></p>
-              <ul class="pkg__list pkg-4"></ul>
-              <p class="pkg__disclaimer" data-i18n="packages.disclaimer">* wherever applicable</p>
-            </div>
-            <button type="button" class="pkg__btn btn-pkg-d" data-i18n="packages.pkg4_btn" data-request-pkg>Offerte anfragen</button>
-            <p class="pkg__note" data-i18n="packages.pkg4_note" data-i18n-html="true">Einrichtungsinvestition <span class="pkg__setup-range">~CHF 1500-2000</span> · <span class="pkg__highlight">Entfällt bei 2-Jahres-Servicevertrag</span></p>
-          </div>
-        </div>
-      </div>
-      <p class="pkg__drivers reveal" data-i18n="packages.price_drivers">Ihre Offerte richtet sich nach der Anzahl der Sensoren und Geräte, den gewünschten Automationen, dem Zeitaufwand vor Ort und dem Betreuungsumfang. Die gezeigten Preise und Leistungen sind Richtwerte; Ihre persönliche Offerte kann abweichen.</p>
-      <p class="pkg__shading-note reveal" data-i18n="packages.shading_note">* Nur, wo bereits elektrisch gesteuerte Beschattungen (Storen, Rollläden, Markisen) vorhanden sind.</p>
-      <p class="pkg-safety-line" id="pkg-safety-line" data-audiences="basis senioren" hidden>
-        <span data-i18n="packages.safety_line">Konihaus ist kein Notrufdienst. Im Notfall: 144 oder 112.</span>
-        <a href="#safety" data-i18n="packages.safety_more">Mehr dazu</a>
-      </p>
-      <p style="text-align:center;margin-top:24px;font-size:0.8125em;color:var(--ink-4);" class="reveal" data-i18n="packages.footer" data-i18n-html="true">
-        Preise inkl. MwSt. · Hardware einmalig bei Erstinstallation ·
-        <a href="#contact" style="color:var(--forest);text-decoration:underline;">Kostenlose Beratung für
-          alle</a>
-      </p>
-      
+      <p class="pricing__foot reveal" data-i18n="pricing.foot">Gerätepreise inkl. MwSt. · Konihaus ist nicht mehrwertsteuerpflichtig, auf die Arbeit kommt keine MwSt. · Elektroarbeiten an 230 V durch Ihren oder einen Partner-Elektriker.</p>
     </div>
   </section>
 
@@ -1238,7 +1104,7 @@
             <li><a href="#services" data-i18n="footer.col1_l0">Was ich mache</a></li>
                 <li><a href="#devices" data-i18n="footer.col1_l2">Geräte &amp; Technik</a></li>
             <li><a href="/home-assistant-schweiz" data-ha-link data-i18n="footer.col1_l5">Home Assistant Schweiz</a></li>
-            <li><a href="#packages" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
+            <li><a href="/preise/" data-href-de="/preise/" data-href-en="/pricing/" data-i18n="footer.col1_l1">Pakete &amp; Preise</a></li>
             <li><a href="https://app.konihaus.ch" target="_blank" rel="noopener"><span data-i18n="nav.app">App</span><span class="nav__badge" data-i18n="nav.new">Neu</span></a></li>
             <li><a href="https://catalog.konihaus.ch/"><span data-i18n="nav.catalog">Katalog</span><span class="nav__badge" data-i18n="nav.new">Neu</span></a></li>
           </ul>
