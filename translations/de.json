@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Konihaus – Koni Smarthome Schweiz | Smart Home persönlich betreut"
+    "title": "Konihaus - Koni Smarthome Schweiz | Smart Home persönlich betreut"
   },
   "nav": {
     "about_us": "Über uns",
@@ -29,7 +29,7 @@
     "note": "Nur auf diesem Gerät gespeichert."
   },
   "hero": {
-    "eye": "Koni Smarthome · Schweiz",
+    "eye": "Koni Smarthome - Schweiz",
     "h1": "Ihr Zuhause.<br><em>Intelligent.</em><br>Privat.",
     "hero_tagline1": "Ihr Zuhause.<br><em>Intelligent.</em><br>Privat.",
     "hero_tagline2": "Ihre<br>Ferienhaus.<br><em>Geschützt.</em><br>Immer im Griff.",
@@ -88,7 +88,7 @@
     "pkg1_tag_mieter": "Einfacher Einstieg ohne Umbau",
     "pkg1_tag_ferienhaus": "Präsenz und Zutritt im Blick",
     "pkg1_price": "39",
-    "pkg1_assume": "Typisch für eine 1-2-Zimmer-Wohnung · ca. 7 Geräte",
+    "pkg1_assume": "Typisch für eine 1-2-Zimmer-Wohnung - ca. 7 Geräte",
     "basis_pkg1_outcomes": [
       "Im Monatsbericht sehen, wie Ihr Zuhause genutzt wird",
       "Wissen, ob Türen und Fenster offen oder geschlossen sind",
@@ -142,7 +142,7 @@
       "E-Mail- & WhatsApp-Support (Antwort innert 48h)"
     ],
     "pkg1_btn": "Offerte anfragen",
-    "pkg1_note": "Hardware und Einrichtung einmalig <span class=\"pkg__setup-range\">~CHF 500</span> · <span class=\"pkg__highlight\">Keine Mindestlaufzeit</span>",
+    "pkg1_note": "Hardware und Einrichtung einmalig <span class=\"pkg__setup-range\">~CHF 500</span> - <span class=\"pkg__highlight\">Keine Mindestlaufzeit</span>",
     "pkg2_badge": "Essential",
     "pkg2_name_basis": "Standard",
     "pkg2_name_senioren": "Sicher zu Hause",
@@ -153,7 +153,7 @@
     "pkg2_tag_mieter": "Vermögenswerte schützen",
     "pkg2_tag_ferienhaus": "Grundschutz bei Abwesenheit",
     "pkg2_price": "79",
-    "pkg2_assume": "Typisch für eine 3-Zimmer-Wohnung · ca. 8 Geräte",
+    "pkg2_assume": "Typisch für eine 3-Zimmer-Wohnung - ca. 8 Geräte",
     "basis_pkg2_outcomes": [
       "Wasseralarm auf dem Handy — auch wenn Sie unterwegs sind",
       "Bei Rauch oder CO werden Sie direkt aufs Handy benachrichtigt",
@@ -226,7 +226,7 @@
       "Beschattungs-Automatisierung*"
     ],
     "pkg2_btn": "Offerte anfragen",
-    "pkg2_note": "Einrichtungsinvestition <span class=\"pkg__setup-range\">~CHF 700</span> · <span class=\"pkg__highlight\">Entfällt bei 2-Jahres-Servicevertrag</span>",
+    "pkg2_note": "Einrichtungsinvestition <span class=\"pkg__setup-range\">~CHF 700</span> - <span class=\"pkg__highlight\">Entfällt bei 2-Jahres-Servicevertrag</span>",
     "pkg3_badge": "Empfohlen",
     "pkg3_name_basis": "Advanced",
     "pkg3_name_senioren": "Seelenfrieden",
@@ -237,7 +237,7 @@
     "pkg3_tag_mieter": "Kompletter Schutz und Überwachung",
     "pkg3_tag_ferienhaus": "Überwachung und Kontrolle",
     "pkg3_price": "139",
-    "pkg3_assume": "Typisch für ein Einfamilienhaus · ca. 12-15 Geräte",
+    "pkg3_assume": "Typisch für ein Einfamilienhaus - ca. 12-15 Geräte",
     "basis_pkg3_outcomes": [
       "Sehen, wer klingelt — auch von unterwegs",
       "Sie erfahren, wenn im Haus ungewöhnlich lange nichts passiert",
@@ -308,7 +308,7 @@
       "Telefon-Support (Antwort innert 12h, Geschäftszeiten)"
     ],
     "pkg3_btn": "Offerte anfragen",
-    "pkg3_note": "Einrichtungsinvestition <span class=\"pkg__setup-range\">~CHF 1’500</span> · <span class=\"pkg__highlight\">Entfällt bei 2-Jahres-Servicevertrag</span>",
+    "pkg3_note": "Einrichtungsinvestition <span class=\"pkg__setup-range\">~CHF 1’500</span> - <span class=\"pkg__highlight\">Entfällt bei 2-Jahres-Servicevertrag</span>",
     "pkg4_badge": "Premium",
     "pkg4_name_basis": "All-in",
     "pkg4_name_senioren": "Unabhängig Wohnen",
@@ -319,7 +319,7 @@
     "pkg4_tag_mieter": "Maximale Kontrolle & Komfort",
     "pkg4_tag_ferienhaus": "Vollständige Intelligenz & nahtlose Verwaltung",
     "pkg4_price": "249",
-    "pkg4_assume": "Typisch für ein grosses Haus · ca. 20 Geräte und individuelle Automationen",
+    "pkg4_assume": "Typisch für ein grosses Haus - ca. 20 Geräte und individuelle Automationen",
     "basis_pkg4_outcomes": [
       "Zutritt per App vergeben — ohne Schlüsselübergabe",
       "Sie sagen, was Ihr Zuhause tun soll — ich programmiere die Automationen",
@@ -388,9 +388,9 @@
       "★ Prioritäts-Support"
     ],
     "pkg4_btn": "Offerte anfragen",
-    "pkg4_note": "Einrichtungsinvestition <span class=\"pkg__setup-range\">~CHF 2’000</span> · <span class=\"pkg__highlight\">Entfällt bei 2-Jahres-Servicevertrag</span>",
+    "pkg4_note": "Einrichtungsinvestition <span class=\"pkg__setup-range\">~CHF 2’000</span> - <span class=\"pkg__highlight\">Entfällt bei 2-Jahres-Servicevertrag</span>",
     "details_btn": "Details",
-    "footer": "Endkundenpreise in Schweizer Franken, keine MwSt. verrechnet · Einrichtungsinvestition entfällt ab Standard bei 2-Jahres-Vereinbarung · <a href=\"#contact\" style=\"color:var(--forest);text-decoration:underline;\">Kostenlose Beratung für alle</a>",
+    "footer": "Endkundenpreise in Schweizer Franken, keine MwSt. verrechnet - Einrichtungsinvestition entfällt ab Standard bei 2-Jahres-Vereinbarung - <a href=\"#contact\" style=\"color:var(--forest);text-decoration:underline;\">Kostenlose Beratung für alle</a>",
     "disclaimer": "* soweit zutreffend",
     "price_drivers": "Ihre Offerte richtet sich nach der Anzahl der Sensoren und Geräte, den gewünschten Automationen, dem Zeitaufwand vor Ort und dem Betreuungsumfang. Die gezeigten Preise und Leistungen sind Richtwerte; Ihre persönliche Offerte kann abweichen.",
     "shading_note": "* Nur, wo bereits elektrisch gesteuerte Beschattungen (Storen, Rollläden, Markisen) vorhanden sind.",
@@ -413,7 +413,7 @@
     "step2_tag3": "Unverbindlich",
     "step3_t": "Installation & Einrichtung",
     "step3_b": "Nach Ihrer Zusage installiere ich alle Geräte, richte die Plattform ein und konfiguriere die Automationen. 2-4 Stunden, keine Eingriffe ins Mauerwerk. Danach zeige ich Ihnen und Ihrer Familie, wie alles funktioniert, einfach und ohne Fachjargon, mit Handbuch in Deutsch und Englisch.",
-    "step3_tag1": "Vor Ort · 2-4 Stunden",
+    "step3_tag1": "Vor Ort - 2-4 Stunden",
     "step3_tag2": "Handbuch inkl.",
     "step4_t": "Laufende Fernbetreuung",
     "step4_b": "Ich überwache Ihr System, führe Updates durch und bin bei Problemen erreichbar. Monatlicher Bericht für Sie und Ihre Familie.",
@@ -466,11 +466,11 @@
     "hub_lbl": "Das Herzstück Ihres Systems",
     "hub_brand": "konihaus",
     "hub_name": "greenhub",
-    "hub_sub": "+ Zigbee ZBT3 Dongle · Secure Remote Access",
+    "hub_sub": "+ Zigbee ZBT3 Dongle - Secure Remote Access",
     "hub_row1_l": "Betrieb",
     "hub_row1_v": "100% lokal",
     "hub_row2_l": "Protokolle",
-    "hub_row2_v": "Zigbee · Matter · Thread",
+    "hub_row2_v": "Zigbee - Matter - Thread",
     "hub_row3_l": "Stromverbrauch",
     "hub_row3_v": "4-7 Watt",
     "hub_row4_l": "Speicher",
@@ -483,7 +483,7 @@
     "hub_note": "★ Daten werden lokal verarbeitet. Fernzugriff — egal ob durch Sie oder für den Support durch uns — ist verschlüsselt. Benachrichtigungen sind optional und laufen ggf. über externe Dienste wie Apple oder Google.",
     "brands_lbl": "Kompatibel mit Geräten von",
     "brands_more": "und vielen mehr",
-    "catalog_count": "Geräte im Katalog – und es werden laufend mehr",
+    "catalog_count": "Geräte im Katalog - und es werden laufend mehr",
     "catalog_btn": "Katalog ansehen →"
   },
   "about": {
@@ -492,7 +492,7 @@
     "badge": "15+",
     "badge_lbl": "Jahre<br>Erfahrung",
     "name": "Konrad 'Koni' Hefelle",
-    "role": "Gründer · Solution Architect",
+    "role": "Gründer - Solution Architect",
     "p1": "Mein Name ist Konrad — alle nennen mich Koni. Als Solution Architect mit Schwerpunkt Frontend-Technologie mache ich komplexe Systeme verständlich und nutzbar.",
     "p2": "Konihaus entstand aus meiner eigenen Frustration: Entweder kauft man sich in ein proprietäres Ökosystem ein, oder man kämpft sich als Technikprofi alleine durch. Eine professionell betreute, lokale Lösung gab es nicht — bis jetzt.",
     "quote": "Ich möchte, dass Ihr Zuhause für Sie arbeitet — nicht für Amazon oder Google."
@@ -503,13 +503,13 @@
     "sub": "Stimmen aus unseren Pilotinstallationen.",
     "t1_q": "Endlich kann ich von Basel aus prüfen, ob die Heizung meiner Mutter in Zürich funktioniert. Koni hat alles in drei Stunden eingerichtet.",
     "t1_name": "Markus R.",
-    "t1_meta": "Sohn einer Pilotkunden · Zürich",
+    "t1_meta": "Sohn einer Pilotkunden - Zürich",
     "t2_q": "Mein Ferienhaus in Zermatt war immer eine Sorge. Jetzt bekomme ich sofort eine Nachricht wenn etwas nicht stimmt — Wasserrohr, Fenster, alles.",
     "t2_name": "Sandra K.",
-    "t2_meta": "Ferienwohnungsbesitzerin · Zermatt",
+    "t2_meta": "Ferienwohnungsbesitzerin - Zermatt",
     "t3_q": "Ich dachte, Smarthome sei nichts für mich. Koni hat mir in einer Stunde alles erklärt — ohne einen einzigen Fachbegriff.",
     "t3_name": "Heidi F.",
-    "t3_meta": "Rentnerin · Bern — Pilotkundin"
+    "t3_meta": "Rentnerin - Bern — Pilotkundin"
   },
   "cta": {
     "eye": "Loslegen",
@@ -517,7 +517,7 @@
     "sub": "Kostenlose Erstberatung. Keine Verpflichtungen. Ich höre zu und empfehle, was wirklich zu Ihnen passt.",
     "btn1": "Beratung anfragen →",
     "btn2": "hallo@konihaus.ch",
-    "note": "Antwort innerhalb 24h · Kein Callcenter — Sie sprechen direkt mit Koni"
+    "note": "Antwort innerhalb 24h - Kein Callcenter — Sie sprechen direkt mit Koni"
   },
   "contact": {
     "form_prefill_discount": "Rabattcode: {code} (10% auf das 1. Jahr)",
@@ -526,7 +526,7 @@
     "p": "Mehr Sicherheit, weniger Aufwand, ein Zuhause, das mitdenkt: Schreiben Sie mir kurz, worum es geht. Ich melde mich innert 24 Stunden.",
     "detail1": "hallo@konihaus.ch",
     "detail2": "+41 78 237 96 85",
-    "detail3": "Affoltern am Albis, Zürich · Einsatz CH-weit",
+    "detail3": "Affoltern am Albis, Zürich - Einsatz CH-weit",
     "direct_lead": "Lieber direkt?",
     "form_name_label": "Name",
     "form_name_placeholder": "Max Muster",
@@ -541,7 +541,7 @@
     "form_message_label": "Ihre Situation",
     "form_message_placeholder": "Wo wohnen Sie, und was soll Ihr Zuhause können? Zum Beispiel mehr Sicherheit, weniger Stromverbrauch oder Fernzugriff …",
     "map_place": "Affoltern am Albis",
-    "map_sub": "Kanton Zürich · Einsatz in der ganzen Schweiz",
+    "map_sub": "Kanton Zürich - Einsatz in der ganzen Schweiz",
     "form_prefill": "Interesse an: {package} (ab CHF {price}/Monat).",
     "form_submit": "Nachricht senden →",
     "form_sending": "Wird gesendet …",
@@ -577,7 +577,7 @@
     "col3_l2": "Datenschutz",
     "col3_l3": "Cookie-Erklärung",
     "col3_l4": "AGB",
-    "copy": "© 2026 Konihaus® · Koni Smarthome Schweiz",
+    "copy": "© 2026 Konihaus® - Koni Smarthome Schweiz",
     "ch": "Ihr smartes Schweizer Zuhause, persönlich betreut",
     "hosting": "Anmeldedaten in der Schweiz gespeichert bei"
   },
@@ -715,7 +715,7 @@
     "out_sonja2": "Sieht über die App, dass die Medikamenteneinnahme wie gewohnt läuft.",
     "out_sonja3": "Kann zwei Wochen ohne Besuch überbrücken, mit einem beruhigteren Gefühl.",
     "cost_title": "Die Kosten",
-    "cost_note": "Installation rund 8 Std. à CHF 120 · Betreuung inkl. vierteljährlichem Hausbesuch",
+    "cost_note": "Installation rund 8 Std. à CHF 120 - Betreuung inkl. vierteljährlichem Hausbesuch",
     "cta_t": "Ist das etwas für Ihre Situation?",
     "cta_b": "Sehen Sie sich das Paket «Unabhängig Wohnen» im Detail an, oder vereinbaren Sie eine kostenlose, unverbindliche Beratung.",
     "cta_btn1": "Paket ansehen",
@@ -814,7 +814,7 @@
     "out_kund1": "Ein warmes Handtuch, passendes Licht und frische Luft.",
     "out_kund2": "Walk-ins sehen sofort, ob ein Stuhl frei ist.",
     "out_kund3": "Keine Kameras an den Stühlen — der Salon bleibt privat.",
-    "cost_note": "Installation rund 12 Std. à CHF 120 · ca. 25 Geräte, ohne Bohren",
+    "cost_note": "Installation rund 12 Std. à CHF 120 - ca. 25 Geräte, ohne Bohren",
     "cta_t": "Ist das etwas für Ihren Betrieb?",
     "cta_b": "Sehen Sie sich das Paket «All in» im Detail an, oder vereinbaren Sie eine kostenlose, unverbindliche Beratung.",
     "sol1_t": "Öffnungs-Szene nach Terminkalender",
@@ -882,7 +882,7 @@
     "out_reise1": "Nepal, Thailand, Peru geniessen — ohne tägliche Sorgen ums Haus.",
     "out_reise2": "Zurückkommen zu einem Haus, das in der Zwischenzeit gepflegt im Blick war.",
     "out_reise3": "Ein einziger verhinderter Wasserschaden kann die Systemkosten um ein Vielfaches übersteigen.",
-    "cost_note": "Installation und Einführung rund 8 Std. à CHF 120 · keine Mindestlaufzeit",
+    "cost_note": "Installation und Einführung rund 8 Std. à CHF 120 - keine Mindestlaufzeit",
     "cta_t": "Planen Sie eine längere Abwesenheit?",
     "cta_b": "Sehen Sie sich das Paket «Advanced» im Detail an, oder vereinbaren Sie eine kostenlose, unverbindliche Beratung.",
     "p_subtitle": "Peter und Helene reisen sechs Monate um die Welt, ihr Haus bleibt leer. So könnte Konihaus es im Blick behalten, ohne Kameras und ohne Dschungel an Geräten.",
@@ -949,7 +949,7 @@
     "out_david1": "Sieht auch von unterwegs, dass zu Hause alles in Ordnung ist.",
     "out_david2": "Keine baulichen Eingriffe: Alles klebt oder wird eingesteckt.",
     "out_david3": "Das System zieht beim nächsten Zuhause mit um.",
-    "cost_note": "Installation rund 3 Std. à CHF 120 · ohne Bohren, zieht beim Umzug mit",
+    "cost_note": "Installation rund 3 Std. à CHF 120 - ohne Bohren, zieht beim Umzug mit",
     "cta_t": "Ist das etwas für Ihre Familie?",
     "cta_b": "Sehen Sie sich das Mieter-Paket im Detail an, oder vereinbaren Sie eine kostenlose, unverbindliche Beratung."
   },
@@ -990,7 +990,7 @@
     "out_georg2": "Sieht über den monatlichen Bericht, dass alles normal läuft.",
     "out_georg3": "Muss nicht mehr so oft nachfragen, ob alles in Ordnung ist.",
     "cost_title": "Die Kosten",
-    "cost_note": "Installation rund 3 Std. à CHF 120 · ohne bauliche Eingriffe, jederzeit mitnehmbar",
+    "cost_note": "Installation rund 3 Std. à CHF 120 - ohne bauliche Eingriffe, jederzeit mitnehmbar",
     "cta_t": "Ist das etwas für Ihre Situation?",
     "cta_b": "Sehen Sie sich das Paket «Mieterschutz» im Detail an, oder vereinbaren Sie eine kostenlose, unverbindliche Beratung.",
     "cta_btn1": "Paket ansehen",
@@ -1022,7 +1022,7 @@
     "out_business2": "Ein professioneller Auftritt mit persönlichem Code und freundlichen Hinweisen.",
     "out_business3": "Zufriedenere Gäste und potenziell bessere Bewertungen.",
     "cost_title": "Die Kosten",
-    "cost_note": "Installation rund 7 Std. à CHF 120 · der Ablauf folgt dem Buchungskalender",
+    "cost_note": "Installation rund 7 Std. à CHF 120 - der Ablauf folgt dem Buchungskalender",
     "cta_t": "Ist das etwas für Ihre Situation?",
     "cta_b": "Sehen Sie sich das Paket «Ferienfrieden» im Detail an, oder vereinbaren Sie eine kostenlose, unverbindliche Beratung.",
     "cta_btn1": "Paket ansehen",
@@ -1112,7 +1112,7 @@
     "out_home2": "Nachrüstbare Komponenten je nach Bedarf.",
     "out_home3": "Mitnehmbare Ergänzungen, falls er einmal umzieht.",
     "cost_title": "Die Kosten",
-    "cost_note": "Geräte sind schon vorhanden, nur ein Hub kommt dazu · Einrichtung rund 10 Std. à CHF 120",
+    "cost_note": "Geräte sind schon vorhanden, nur ein Hub kommt dazu - Einrichtung rund 10 Std. à CHF 120",
     "cta_t": "Ist das etwas für Ihre Situation?",
     "cta_b": "Sehen Sie sich das Paket «Smart Living» im Detail an, oder vereinbaren Sie eine kostenlose, unverbindliche Beratung.",
     "cta_btn1": "Paket ansehen",
@@ -1209,7 +1209,7 @@
     "safe_4": "Die Farbe für den Zutritt braucht ein smartes Türschloss, das zur Tür passt. Das klärt Koni beim Besuch.",
     "safe_5": "Konihaus ist kein Notruf- und kein medizinischer Dienst. Im Notfall wählen Sie 112 (oder 117, 118, 144).",
     "cost_title": "Die Kosten",
-    "cost_note": "Installation rund 7 Std. à CHF 120 · alle Bausteine, inklusive Video-Türklingel und Vibrationskissen",
+    "cost_note": "Installation rund 7 Std. à CHF 120 - alle Bausteine, inklusive Video-Türklingel und Vibrationskissen",
     "p_cta_b": "Schreiben Sie uns per WhatsApp oder über das Kontaktformular, ein Anruf ist nicht nötig. Danach komme ich bei Ihnen vorbei, schaue mir alles vor Ort an und erstelle Ihre persönliche Offerte.",
     "share_text": "Die Klingel, die man sieht: eine Geschichte über Konihaus:",
     "cta_btn2": "Kostenlose Beratung",
@@ -1240,7 +1240,7 @@
     "sub": "Räume, Heizung, Sicherheit und Energie — ruhig und übersichtlich in einer App. Sie läuft lokal in Ihrem System, und Ihr Zuhause funktioniert auch dann, wenn Sie nie hineinschauen.",
     "cta1": "Kostenlose Beratung →",
     "cta2": "Funktionen ansehen",
-    "hero_note": "Neu bei Konihaus · Bilder aus einer echten Installation",
+    "hero_note": "Neu bei Konihaus - Bilder aus einer echten Installation",
     "f_eye": "Was die App kann",
     "f_h2": "Fünf Ansichten.<br><em>Alles Wichtige.</em>",
     "f1_t": "Favoriten & Wetter",
@@ -1325,10 +1325,10 @@
     "c1_tag": "einmalig",
     "c2_t": "Installation & Einrichtung",
     "c2_b": "Montage, Einrichtung der Zentrale und Ihre Automationen. Nach Gerätetyp und Aufwand berechnet und fix offeriert.",
-    "c2_tag": "einmalig · CHF 120 pro Stunde",
+    "c2_tag": "einmalig - CHF 120 pro Stunde",
     "c3_t": "Systembetreuung",
     "c3_b": "Überwachung, Updates, Sicherungen in die Schweizer Cloud und ein Besuch pro Jahr. Freiwillig, jährlich verrechnet.",
-    "c3_tag": "optional · ab CHF 29 pro Monat",
+    "c3_tag": "optional - ab CHF 29 pro Monat",
     "ex_label": "Beispiel",
     "ex_dev": "Geräte",
     "ex_inst": "Installation",
@@ -1337,7 +1337,7 @@
     "ex_flyer": "Mit Flyer-Code und 2 Jahren Betreuung: <b>10 % auf alles</b>, also CHF 3'240 einmalig und CHF 540 pro Jahr.",
     "cta1": "So entsteht der Preis →",
     "cta2": "Kostenlose Erstberatung",
-    "foot": "Gerätepreise inkl. MwSt. · Konihaus ist nicht mehrwertsteuerpflichtig, auf die Arbeit kommt keine MwSt. · Elektroarbeiten an 230 V durch Ihren oder einen Partner-Elektriker."
+    "foot": "Gerätepreise inkl. MwSt. - Konihaus ist nicht mehrwertsteuerpflichtig, auf die Arbeit kommt keine MwSt. - Elektroarbeiten an 230 V durch Ihren oder einen Partner-Elektriker."
   },
   "usecost": {
     "lbl": "Beispielrechnung",
